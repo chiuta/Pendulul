@@ -3,7 +3,7 @@
   "slug": "pendulul",
   "name": "Pendulul 3D",
   "version": "2.2.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Pendulul: simulare 3D a unei planete care oscilează între trei stele și o gaură neagră, cu textele complete ale seriei de 9 volume. Funcționează offline, într-un singur fișier.",
   "egress": [],
   "permissions": [
@@ -14,8 +14,8 @@
   "storageKeys": [
     "pendulul."
   ],
-  "sizeBytes": 1288332,
-  "sha256": "f2a33bca17d6ceab4c348dfe4358e790707add4e4b897715635c30afeb1cfcdd",
+  "sizeBytes": 1288392,
+  "sha256": "a857cb4218115323a2a519694d39a0ec63fb5c338d75483efa8f5d1a2f8c2c13",
   "csp": {
     "present": true,
     "directives": {
@@ -27,7 +27,8 @@
       "base-uri": "'none'",
       "form-action": "'none'",
       "manifest-src": "'self'",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'self'"
