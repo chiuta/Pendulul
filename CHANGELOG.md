@@ -1,5 +1,9 @@
 # Jurnal de modificări — Pendulul
 
+## Metadate (fără versiune nouă) — 2026-12-13
+
+SEO pentru paginile găzduite (docs/): adresă canonică pe pendulul.chiuta.ro, Open Graph și Twitter, JSON-LD (WebApplication pentru simulare, Book pentru pagina cărții), robots.txt și sitemap.xml; descrierea simulării scurtată sub 160 de caractere. Același bloc de metadate este pus și în `simulare/build.mjs`, ca să rămână la următoarea construire. Versiunea (2.2.3) nu se schimbă: codul și textele sunt aceleași.
+
 ## 2.2.3 — 2026-11-20
 
 Anterior: v2.2.2.
