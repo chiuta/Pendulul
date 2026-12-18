@@ -14,8 +14,8 @@
   "storageKeys": [
     "pendulul."
   ],
-  "sizeBytes": 1289625,
-  "sha256": "e18d06831fc60a3aee4ec9941866a56813b2489c6a2ecef995cb75c976a63468",
+  "sizeBytes": 1330956,
+  "sha256": "a8913958c7fd6b6d319a6ffaf2d57306b42ff888f3ca6c0b49e590aa2fad2af6",
   "csp": {
     "present": true,
     "directives": {
@@ -49,11 +49,12 @@
       "a11y",
       "share",
       "label",
+      "quality",
       "bundle"
     ]
   },
   "kit": {
-    "version": "1.8.1",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -62,8 +63,20 @@
       "a11y",
       "share",
       "label",
+      "quality",
       "bundle"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 25,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
